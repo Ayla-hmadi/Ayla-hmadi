@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 320" width="900" height="320" role="img" aria-labelledby="title desc">
+  <title id="title">Ayla Hmadi</title>
+  <desc id="desc">Software and AI Engineer. Domain Owner at Cardinal Health WaveMark, Lead Software Engineer at Devitty. Focus: agentic AI, LLM apps, cloud architecture. President of LOOP. AWS Solutions Architect Associate. Based in Beirut, Lebanon.</desc>
+  <style>
+    .t { font: 15px ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace; }
+    .big { font: 700 54px ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace; letter-spacing: -2px; }
+    .cursor { animation: blink 1.1s steps(1) infinite; }
+    @keyframes blink { 50% { opacity: 0; } }
+    .in { opacity: 0; animation: fade .5s ease-out forwards; }
+    @keyframes fade { to { opacity: 1; } }
+    @media (prefers-reduced-motion: reduce) { .cursor, .in { animation: none; opacity: 1; } }
+  </style>
+  <rect x="0.5" y="0.5" width="899" height="319" rx="12" fill="#0d1117" stroke="#30363d"/>
+  <path d="M0.5 12.5a12 12 0 0 1 12-12h875a12 12 0 0 1 12 12v23.5h-899z" fill="#161b22"/>
+  <line x1="0.5" y1="36" x2="899.5" y2="36" stroke="#30363d"/>
+  <circle cx="24" cy="18" r="6" fill="#ff5f57"/><circle cx="44" cy="18" r="6" fill="#febc2e"/><circle cx="64" cy="18" r="6" fill="#28c840"/>
+  <text x="450" y="23" text-anchor="middle" class="t" fill="#8b949e" style="font-size:13px">ayla@hmadi: ~</text>
+
+  <g>
+    <circle cx="150" cy="160" r="82" fill="none" stroke="#30363d" stroke-width="2"/>
+    <circle cx="150" cy="160" r="82" fill="none" stroke="#58a6ff" stroke-width="3" stroke-dasharray="120 395" stroke-linecap="round" transform="rotate(-90 150 160)"/>
+    <text x="150" y="178" text-anchor="middle" class="big" fill="#e6edf3">AH</text>
+    <text x="150" y="268" text-anchor="middle" class="t" fill="#8b949e" style="font-size:13px">Ayla Hmadi</text>
+  </g>
+
+  <text x="300" y="72" class="t"><tspan fill="#d2a8ff">ayla@hmadi</tspan><tspan fill="#8b949e"> ~ $ </tspan><tspan fill="#e6edf3">whoami</tspan></text>
+  <g class="in" style="animation-delay:.3s">
+        <text x="300" y="108" class="t"><tspan fill="#7ee787">role</tspan><tspan x="400" fill="#e6edf3">Software Engineer · AI Engineer</tspan></text>
+    <text x="300" y="132" class="t"><tspan fill="#7ee787">now</tspan><tspan x="400" fill="#e6edf3">Domain Owner @ Cardinal Health WaveMark</tspan></text>
+    <text x="300" y="156" class="t"><tspan x="400" fill="#e6edf3">Lead Software Engineer @ Devitty</tspan></text>
+    <text x="300" y="180" class="t"><tspan fill="#7ee787">focus</tspan><tspan x="400" fill="#e6edf3">agentic AI · LLM apps · cloud architecture</tspan></text>
+    <text x="300" y="204" class="t"><tspan fill="#7ee787">community</tspan><tspan x="400" fill="#e6edf3">President @ LOOP (Lebanese Org. of Programmers)</tspan></text>
+    <text x="300" y="228" class="t"><tspan fill="#7ee787">certified</tspan><tspan x="400" fill="#e6edf3">AWS Solutions Architect – Associate</tspan></text>
+    <text x="300" y="252" class="t"><tspan fill="#7ee787">based</tspan><tspan x="400" fill="#e6edf3">Beirut, Lebanon</tspan></text>
+  </g>
+  <text x="300" y="294" class="t"><tspan fill="#d2a8ff">ayla@hmadi</tspan><tspan fill="#8b949e"> ~ $ </tspan></text>
+  <rect class="cursor" x="435" y="281" width="9" height="17" fill="#58a6ff"/>
+</svg>
